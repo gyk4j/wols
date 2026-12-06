@@ -2,6 +2,17 @@
 
 # Wireless@SG On Linux Systems (WOLS)
 
+> [!NOTE]
+> IMDA has changed the way users register to use Wireless@SG public hotspot network.
+> Since 12 March 2025, an app is *no longer required*, and the registration 
+> service API has been deprecated. Therefore, this app is no longer relevant or
+> useful.
+>
+> Please visit [Wireless@SG for Consumers](https://www.imda.gov.sg/how-we-can-help/wireless-at-sg/wireless-at-sg-for-consumers)
+> for up-to-date information.
+>
+> Thank you for your interest in this project. This project is no longer maintained.
+
 **WOLS** is an acronym for **W**ireless@SG **O**n **L**inux **S**ystem (WOLS) to assist users in
 creating the required 802.11x wireless connection profile to connect to the free
 nationwide public hotspot network 
